@@ -5,7 +5,7 @@ import {RecursiveCharacterTextSplitter} from "@langchain/textsplitters";
 import {vectorStore} from "./vectorStore.js";
 
 
-export async function ingestPdf(filePath, userId, documentId){
+export async function injestPdf(filePath, userId, documentId){
     //1. read the pdf
     const parser = new PDFParse({data: await readFileSync(filePath)});
     let result;
@@ -38,6 +38,6 @@ export async function ingestPdf(filePath, userId, documentId){
     const docs = await splitter.splitDocuments(pages);
 
     //4. embed chunks and store in db
-    await vectorStore.addDocumnets(docs);
+    await vectorStore.addDocuments(docs);
     return docs.length;
 }

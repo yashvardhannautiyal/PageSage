@@ -1,6 +1,12 @@
 import dotenv from 'dotenv';
 dotenv.config();
 
+import dns from "dns";
+
+//force node.js to use google dns
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
+
 import {MongoClient} from 'mongodb';
 
 if(!process.env.MONGO_DB_URI){
