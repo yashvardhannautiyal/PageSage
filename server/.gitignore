@@ -2,5 +2,5 @@ node_modules
 .env
 backend.md
 
-checkIndex.js
 testEmbed.js
+fix.js

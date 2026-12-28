@@ -15,7 +15,7 @@ app.post("/api/ask", async(req, res) =>{
 
     try{
         //temporary ID until we implement user authentication
-        res.json(await answer(question, "testUser", "python-notes"));
+        res.json(await answer(question, "test-user", "python-notes"));
     }catch(err){
         console.error(err);
         res.status(500).json({error: "Internal server error"});
