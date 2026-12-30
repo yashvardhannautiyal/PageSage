@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Navbar from "./components/Navbar.jsx";
 
 export default function App() {
   const [question, setQuestion] = useState("");
@@ -29,6 +30,7 @@ export default function App() {
 
   return (
     <main>
+      <Navbar />
       <h1>PageSage</h1>
       <form onSubmit={handleSubmit}>
         <input value={question} onChange={(e) => setQuestion(e.target.value)} placeholder="Ask about your PDF" />
